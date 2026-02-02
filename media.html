@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+        }
+        .food{
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .food img{
+            width: 200px;
+            height: 200px;
+        }
+        @media screen and (max-width:576px) {
+            .container{
+            grid-template-columns: repeat(1,1fr);
+            background-color: red;
+            
+            }
+        }
+        @media screen and (min-width:577px) and (max-width:992px){
+            .container{
+                grid-template-columns: repeat(2,250px);
+                color: aqua;
+                background-color: green;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+   <!-- .container>.food*12>img[src="./images/tea.jfif"]+h3{tea-$}+p{price:/$$00}+p>lorem20-->
+    <div class="container">
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-1</h3>
+            <p>price:100</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta quidem consectetur in possimus rerum vitae aperiam inventore, magnam pariatur iste!</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-2</h3>
+            <p>price:200</p>
+            <p>Mollitia, fuga, laboriosam odit beatae aut iure sapiente autem aspernatur nemo eius, tenetur quis. Veritatis laborum nobis magnam non ipsum?</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-3</h3>
+            <p>price:/0300</p>
+            <p>Totam aliquam repellat, asperiores, atque ipsum mollitia perferendis sint ipsa ut hic eius, ipsam illo voluptate deleniti consequatur iure molestiae.</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-4</h3>
+            <p>price:/0400</p>
+            <p>Soluta reiciendis, distinctio nesciunt blanditiis quos consequatur tempore reprehenderit officia doloribus ut? Labore iusto, reprehenderit libero eveniet earum corrupti autem!</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-5</h3>
+            <p>price:/0500</p>
+            <p>Repellendus natus a delectus. Laboriosam eligendi saepe sequi laudantium similique maiores quas deserunt facere voluptatibus doloribus? Veniam saepe sed ab?</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-6</h3>
+            <p>price:/0600</p>
+            <p>Quis voluptates, laborum eius dicta necessitatibus cupiditate excepturi quos aperiam repellendus, quae deleniti placeat aliquid eaque beatae, magnam similique dolorem.</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-7</h3>
+            <p>price:/0700</p>
+            <p>Eaque quibusdam illum beatae quia ipsum libero laborum, iure, qui et facilis aut voluptates unde natus ipsa excepturi explicabo quos.</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-8</h3>
+            <p>price:/0800</p>
+            <p>Voluptatibus repellat eveniet expedita ullam voluptatum, possimus quae odit, incidunt id explicabo ab vitae neque nam quas quibusdam tempora voluptate!</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-9</h3>
+            <p>price:/0900</p>
+            <p>Labore sapiente facere pariatur modi corporis consequuntur ipsum ipsa sequi, facilis dignissimos amet aspernatur dicta veniam corrupti fugiat rerum odit!</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-10</h3>
+            <p>price:/1000</p>
+            <p>Quasi, aperiam nulla. Itaque dolores quas fugit, iusto ratione inventore pariatur quaerat est quisquam aliquid ut, quasi quidem cumque alias.</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-11</h3>
+            <p>price:/1100</p>
+            <p>Incidunt necessitatibus dignissimos veniam, cupiditate porro rerum consequuntur, possimus magni quia illo officiis facilis est doloribus facere minima molestias? Minus.</p>
+        </div>
+        <div class="food">
+            <img src="./images/tea.jfif" alt="">
+            <h3>tea-12</h3>
+            <p>price:/1200</p>
+            <p>Perferendis optio, commodi neque ex, ipsam quia nam dolorem necessitatibus nisi modi dicta blanditiis distinctio. Nostrum, eaque. Nesciunt, magnam aspernatur.</p>
+        </div>
+    </div>
+
+</body>
+</html>

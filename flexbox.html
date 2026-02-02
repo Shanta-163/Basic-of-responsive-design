@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLexbox layout</title>
+    <style>
+        .container{
+            border: 1px solid black;
+            height: 350px;
+            width: 570px;
+            display: flex;/*pasapasi item gula ka rakhe*/
+            /*justify-content: space-between ;/*flex-start,flex-end,space-around:suru o shesh a half jaiga r r majer item gula te same space,space-evenly:proti item r duipase soman jaiga,space-between:suru o sesh item cara baki majer item gula te soman jaiga takbe
+            align-items: center;
+            flex-direction: column;*/
+            flex-wrap: wrap-reverse;
+        }
+        .Cat{
+            border: 2px dashed turquoise;
+            height: 50px;
+            width: 50px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flexbox layout</h1>
+    <div class="container">
+        <div class="Cat">cat-1</div>
+        <div class="Cat">cat-2</div>
+        <div class="Cat">cat-3</div>
+        <div class="Cat">cat-4</div>
+        <div class="Cat">cat-5</div>
+        <div class="Cat">cat-6</div>
+        <div class="Cat">cat-7</div>
+        <div class="Cat">cat-8</div>
+        <div class="Cat">cat-9</div>
+        <div class="Cat">cat-10</div>
+        <div class="Cat">cat-11</div>
+        <div class="Cat">cat-12</div>
+    </div>
+</body>
+</html>
